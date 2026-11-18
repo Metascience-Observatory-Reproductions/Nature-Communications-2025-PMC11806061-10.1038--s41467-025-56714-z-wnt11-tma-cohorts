@@ -12,6 +12,10 @@
 
 Jiang W., Guan B., Sun H., Mi Y., Cai S., Wan R., Li X., Lian P., Li D., Zhao S. "WNT11 Promotes immune evasion and resistance to Anti-PD-1 therapy in liver metastasis." *Nature Communications* 2025; 16: 1429. [doi:10.1038/s41467-025-56714-z](https://doi.org/10.1038/s41467-025-56714-z) · [Europe PMC](https://europepmc.org/article/PMC/PMC11806061).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `PMC11806061-wnt11-tma-cohorts.csv` is the sheet "PDAC" of `41467_2025_56714_MOESM3_ESM.xlsx`, the file listed as Supplementary Data 1, transcribed as stored: 121 rows, the file's own column names. Rows P001–P050 are the pancreatic cohort and C001–C071 the colorectal cohort. All rows use the column names `PDAC_PT_WNT11`, `PDAC_LM_WNT11`, `PDAC_PT_AFF3` and `PDAC_LM_AFF3` (primary tumour, liver metastasis). `source_data_fig1_crc.csv` and `source_data_fig1_pdac.csv` are the two TMA blocks of the Source Data file (`41467_2025_56714_MOESM7_ESM.xlsx`, sheet "figure 1").
@@ -172,7 +176,3 @@ cover the rest of the reproduction.
     cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 
 **Funding stated** (Acknowledgements). "This research was supported by the National Nature Science Foundation of China (82370656, 82372643), Shanghai Rising-Star Program (22QA1401800), and Natural Science Foundation of Shanghai (23ZR1450900)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
